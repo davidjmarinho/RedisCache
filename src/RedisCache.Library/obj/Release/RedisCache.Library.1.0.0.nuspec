@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>RedisCache.Library</id>
+    <version>1.0.0</version>
+    <authors>FCG Tech</authors>
+    <description>Biblioteca de cache distribuído com Redis para APIs .NET</description>
+    <tags>redis cache distributed-cache dotnet</tags>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Microsoft.Extensions.DependencyInjection.Abstractions" version="8.0.2" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="8.0.2" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Options" version="8.0.2" exclude="Build,Analyzers" />
+        <dependency id="StackExchange.Redis" version="2.8.16" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="8.0.5" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/bin/Release/net8.0/RedisCache.Library.dll" target="lib/net8.0/RedisCache.Library.dll" />
+  </files>
+</package>

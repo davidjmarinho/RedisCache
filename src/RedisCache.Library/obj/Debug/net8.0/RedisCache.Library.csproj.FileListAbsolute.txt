@@ -1,0 +1,12 @@
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/bin/Debug/net8.0/RedisCache.Library.deps.json
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/bin/Debug/net8.0/RedisCache.Library.dll
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/bin/Debug/net8.0/RedisCache.Library.pdb
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/obj/Debug/net8.0/RedisCache.Library.csproj.AssemblyReference.cache
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/obj/Debug/net8.0/RedisCache.Library.GeneratedMSBuildEditorConfig.editorconfig
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/obj/Debug/net8.0/RedisCache.Library.AssemblyInfoInputs.cache
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/obj/Debug/net8.0/RedisCache.Library.AssemblyInfo.cs
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/obj/Debug/net8.0/RedisCache.Library.csproj.CoreCompileInputs.cache
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/obj/Debug/net8.0/RedisCache.Library.dll
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/obj/Debug/net8.0/refint/RedisCache.Library.dll
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/obj/Debug/net8.0/RedisCache.Library.pdb
+/Users/david/Documents/repos/testes_isolados/LibCache/RedisCache/src/RedisCache.Library/obj/Debug/net8.0/ref/RedisCache.Library.dll
